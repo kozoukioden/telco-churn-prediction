@@ -1,0 +1,18 @@
+# Ignore text and docx guides
+Yeni Metin Belgesi.txt
+sablon.docx
+rapor_icerigi.txt
+
+# Ignore helper scripts
+read_docx_content.py
+create_notebook.py
+create_notebook_manual.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebooks
+.ipynb_checkpoints
